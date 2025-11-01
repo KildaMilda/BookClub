@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Книги - BookClub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-brand">
+                <span class="logo">📚</span>
+                <h1>BookClub</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="books.html" class="active">Книги</a></li>
+                <li><a href="events.html">События</a></li>
+                <li><a href="login.html" class="btn-login">Войти</a></li>
+                <li><a href="register.html" class="btn-register">Регистрация</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <div class="page-header">
+            <a href="index.html" class="back-btn">← На главную</a>
+            <h1>Наша библиотека</h1>
+            <p>Откройте для себя новые миры</p>
+        </div>
+
+        <div class="books-grid">
+            <div class="book-card">
+                <img src="images/book1.jpeg" alt="Преступление и наказание" width="150" height="220">
+                <div class="book-info">
+                    <h3>Преступление и наказание</h3>
+                    <p>Ф.М. Достоевский</p>
+                    <span class="genre">Классика</span>
+                    <button class="btn-read">Читать</button>
+                </div>
+            </div>
+
+            <div class="book-card">
+                <img src="images/book2.jpg" alt="Мастер и Маргарита" width="150" height="220">
+                <div class="book-info">
+                    <h3>Мастер и Маргарита</h3>
+                    <p>М.А. Булгаков</p>
+                    <span class="genre">Фэнтези</span>
+                    <button class="btn-read">Читать</button>
+                </div>
+            </div>
+
+            <div class="book-card">
+                <img src="images/book3.jpg" alt="1984" width="150" height="220">
+                <div class="book-info">
+                    <h3>1984</h3>
+                    <p>Джордж Оруэлл</p>
+                    <span class="genre">Антиутопия</span>
+                    <button class="btn-read">Читать</button>
+                </div>
+            </div>
+
+            <div class="book-card">
+                <img src="images/book4.jpg" alt="Гарри Поттер" width="150" height="220">
+                <div class="book-info">
+                    <h3>Гарри Поттер</h3>
+                    <p>Дж.К. Роулинг</p>
+                    <span class="genre">Фэнтези</span>
+                    <button class="btn-read">Читать</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 BookClub. Все права защищены.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
